@@ -1,0 +1,12 @@
+[general]
+name=QGIS 3&4 MCP
+description=Socket server for executing MCP commands in QGIS (compatible with QGIS 3.x and 4.x)
+version=2.0
+qgisMinimumVersion=3.0
+qgisMaximumVersion=4.99
+author=QGIS MCP Contributors
+email=your_email@example.com
+category=Plugins
+
+[about]
+about=This plugin starts an MCP server in QGIS to allow command execution from an LLM. Supports both QGIS 3.x (Qt5/PyQt5) and QGIS 4.x (Qt6/PyQt6).
